@@ -2,13 +2,6 @@
 
 An integrated financial model and discounted cash flow (DCF) valuation of **Britannia Industries Ltd** (NSE: BRITANNIA), built in Excel.
 
-- **Project 1:** Integrated 3-statement model (Income Statement, Balance Sheet, Cash Flow) with a 5-year forecast.
-- **Project 2:** FCFF-based DCF valuation, driven live by the Project 1 forecast.
-
-> Educational portfolio project. Not investment advice.
-
----
-
 ## Headline result (Base case)
 
 | Metric | Value |
