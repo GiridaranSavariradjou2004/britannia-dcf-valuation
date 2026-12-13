@@ -125,10 +125,6 @@ Scenario outputs (selector on the `Assumptions` sheet): Bull ₹2,403 · Base �
 
 ---
 
-## Author
-
-**YOUR NAME** · [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · your.email@example.com
-
 ## Disclaimer
 
 For educational purposes only. This is not investment advice or a recommendation to buy or sell any security.
